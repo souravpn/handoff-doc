@@ -2,6 +2,10 @@
 
 A Claude Code plugin that closes the context gap between sessions. It auto-generates a handoff markdown doc when a session ends, injects it silently at the next session start, and nudges Claude mid-session to tag decisions and bugs so the auto-doc actually captures what matters.
 
+## Architecture
+
+![Architecture](public/architecture.png)
+
 ## How it works
 
 ```
@@ -53,7 +57,7 @@ Rules for good tags:
 claude plugin install handoff-doc@claude-plugins-official
 
 # Directly from GitHub
-claude plugin install github:souravnayak/handoff-doc
+claude plugin install github:souravpn/handoff-doc
 
 # Locally during development
 claude plugin install ./handoff-doc
